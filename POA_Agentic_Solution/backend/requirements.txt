@@ -1,0 +1,43 @@
+# Agent Orchestration & Checkpointing
+langgraph
+langgraph-checkpoint-postgres
+
+# LLM & VLM Routing
+langchain-core
+langchain-google-genai
+litellm
+
+# Schemas, Validation & Safe Rules Engine
+pydantic
+pydantic-settings
+jsonschema
+simpleeval
+
+# Local OCR, PDF & Image Preprocessing
+opencv-python-headless
+pillow
+pymupdf
+docling
+onnxruntime
+
+# Privacy & PII Masking
+presidio-analyzer
+presidio-anonymizer
+
+# API & Web Server
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database & Caching
+sqlalchemy[asyncio]
+asyncpg
+alembic
+redis
+
+# Observability & Testing
+langsmith
+logfire
+pytest
+pytest-asyncio
+httpx
